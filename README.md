@@ -27,12 +27,35 @@ Escolha a pasta extraída que contém diretamente os arquivos `pom.xml`, `compos
 
 ### 3. Iniciar o banco de dados MySQL
 
-Abra o terminal integrado do VS Code (`Terminal > New Terminal`) e confirme que ele está na pasta `\Acervo-de-uma-biblioteca-com-emprestimo-dos-livros-Entrega-Final-Limpa\Acervo-de-uma-biblioteca-com-emprestimo-dos-livros-Entrega-Final-Limpa`. Exemplo do caminho na minha máquina: "C:\Users\eduba\Downloads\Acervo-de-uma-biblioteca-com-emprestimo-dos-livros-Entrega-Final-Limpa\Acervo-de-uma-biblioteca-com-emprestimo-dos-livros-Entrega-Final-Limpa". Execute:
+Abra o terminal integrado do VS Code (`Terminal > New Terminal`) e confirme que ele está na pasta `\Acervo-de-uma-biblioteca-com-emprestimo-dos-livros-Entrega-Final-Limpa\Acervo-de-uma-biblioteca-com-emprestimo-dos-livros-Entrega-Final-Limpa`. Exemplo do caminho na minha máquina: "C:\Users\eduba\Downloads\Acervo-de-uma-biblioteca-com-emprestimo-dos-livros-Entrega-Final-Limpa\Acervo-de-uma-biblioteca-com-emprestimo-dos-livros-Entrega-Final-Limpa". 
+
+Antes de executar qualquer coisa, abra o software `Docker Desktop` e certifique de que, no canto inferior esquerdo, esteja indicando `Engine running`.
+
+Execute:
 
 ```powershell
 docker compose up -d mysql
 ```
+--------------------------------
+Caso dê algum erro devido à já existir um container chamado `biblioteca-mysql` no seu computador, provavelmente criado quando executamos as versões anteriores do projeto, basta abrir o PowerShell e executar:
 
+```powershell
+docker ps -a --filter "name=biblioteca-mysql"
+```
+, encontrando o container que está causando o conflito.
+
+Como ele pertence à versão antiga, não precisa manter esse container, portanto execute:
+
+```powershell
+docker rm -f biblioteca-mysql
+```
+Agora, execute novamente o MySQL. Na pasta do projeto que você acabou de baixar, execute:
+
+```powershell
+docker compose up -d mysql
+```
+Continue o processo abaixo.
+--------------------------------
 Confira o estado do banco:
 
 ```powershell

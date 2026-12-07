@@ -27,7 +27,7 @@ Escolha a pasta extraída que contém diretamente os arquivos `pom.xml`, `compos
 
 ### 3. Iniciar o banco de dados MySQL
 
-Abra o terminal integrado do VS Code (`Terminal > New Terminal`) e confirme que ele está na pasta `biblioteca-projeto-completo`. Execute:
+Abra o terminal integrado do VS Code (`Terminal > New Terminal`) e confirme que ele está na pasta `\Acervo-de-uma-biblioteca-com-emprestimo-dos-livros-Entrega-Final-Limpa\Acervo-de-uma-biblioteca-com-emprestimo-dos-livros-Entrega-Final-Limpa`. Exemplo do caminho na minha máquina: "C:\Users\eduba\Downloads\Acervo-de-uma-biblioteca-com-emprestimo-dos-livros-Entrega-Final-Limpa\Acervo-de-uma-biblioteca-com-emprestimo-dos-livros-Entrega-Final-Limpa". Execute:
 
 ```powershell
 docker compose up -d mysql

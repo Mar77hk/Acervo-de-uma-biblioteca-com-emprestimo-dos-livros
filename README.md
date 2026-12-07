@@ -13,11 +13,17 @@ Projeto acadêmico desenvolvido em Java 21 com Spring Boot 3.5.16, Spring MVC, T
 
 No VS Code, recomenda-se instalar as extensões **Extension Pack for Java** e **Spring Boot Extension Pack**.
 
-### 2. Abrir a pasta certa
+### 2. Abrir a pasta correta
 
-Extraia o ZIP e abra no VS Code a pasta `biblioteca-projeto-completo`, aquela que contém os arquivos `pom.xml`, `compose.yaml` e `mvnw.cmd`.
+No GitHub, acesse a branch `Entrega-Final-Limpa`, clique em **Code → Download ZIP** e aguarde o download.
 
-Não abra apenas a pasta `src`.
+Extraia o arquivo ZIP em uma pasta do computador.
+
+Abra o Visual Studio Code e selecione **File → Open Folder**.
+
+Escolha a pasta extraída que contém diretamente os arquivos `pom.xml`, `compose.yaml`, `mvnw.cmd` e a pasta `src`.
+
+**Importante:** não abra apenas a pasta `src`. O terminal precisa estar na raiz do projeto, onde está localizado o arquivo `pom.xml`.
 
 ### 3. Iniciar o banco de dados MySQL
 

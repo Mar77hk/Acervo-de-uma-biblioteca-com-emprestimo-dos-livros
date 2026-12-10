@@ -8,7 +8,7 @@ Projeto acadêmico desenvolvido em Java 21 com Spring Boot 3.5.16, Spring MVC, T
 
 - JDK 21 instalado. Confira no terminal com `java -version`.
 - Docker Desktop instalado e aberto.
-- Visual Studio Code instalado.
+- Visual Studio Code instalado com extensões: Language Support for Java(TM) by Red Hat  v1.59.0; Spring Boot Extension Pack; Debugger for Java e Maven for Java.
 - Internet na primeira execução para baixar o Maven e as dependências do projeto.
 
 No VS Code, recomenda-se instalar as extensões **Extension Pack for Java** e **Spring Boot Extension Pack**.

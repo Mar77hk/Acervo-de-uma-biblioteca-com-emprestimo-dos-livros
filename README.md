@@ -170,6 +170,14 @@ A primeira execução precisa de internet. Verifique a conexão e execute novame
 
 Encerre o outro processo que usa a porta 8080 ou altere `server.port` em `src/main/resources/application.properties`.
 
+**Erro 'no configuration file provided: not found'** 
+
+No Visual Studio rode:
+'''cd .\Acervo-de-uma-biblioteca-com-emprestimo-dos-livros-Entrega-Final-Limpa
+dir
+docker compose up -d mysql
+docker compose ps'''
+
 ## Parar o banco sem apagar os dados
 
 ```powershell
@@ -190,12 +198,3 @@ $env:DB_USERNAME = "seu_usuario"
 $env:DB_PASSWORD = "sua_senha"
 .\mvnw.cmd spring-boot:run
 ```
-
-## Erro 'no configuration file provided: not found' 
-
-No Visual Studio rode:
-
-cd .\Acervo-de-uma-biblioteca-com-emprestimo-dos-livros-Entrega-Final-Limpa
-dir
-docker compose up -d mysql
-docker compose ps

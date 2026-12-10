@@ -170,13 +170,18 @@ A primeira execução precisa de internet. Verifique a conexão e execute novame
 
 Encerre o outro processo que usa a porta 8080 ou altere `server.port` em `src/main/resources/application.properties`.
 
-**Erro 'no configuration file provided: not found'** 
+**Erro `no configuration file provided: not found` ao rodar o Docker Compose**
 
-No Visual Studio rode:
-'''cd .\Acervo-de-uma-biblioteca-com-emprestimo-dos-livros-Entrega-Final-Limpa
+O terminal não está na pasta que contém o `compose.yaml`. Ao extrair o ZIP no Windows, o projeto costuma ficar dentro de uma segunda pasta com o mesmo nome. No terminal do VS Code (PowerShell), entre na pasta interna, confira se `compose.yaml`, `pom.xml`, `mvnw.cmd` e `src` aparecem na listagem e suba o banco novamente:
+
+```powershell
+cd .\Acervo-de-uma-biblioteca-com-emprestimo-dos-livros-Entrega-Final-Limpa
 dir
 docker compose up -d mysql
-docker compose ps'''
+docker compose ps
+```
+
+Use essa mesma pasta para abrir o projeto no VS Code e executar os comandos do Maven.
 
 ## Parar o banco sem apagar os dados
 

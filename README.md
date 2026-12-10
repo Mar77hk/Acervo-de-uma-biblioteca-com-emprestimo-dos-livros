@@ -191,24 +191,11 @@ $env:DB_PASSWORD = "sua_senha"
 .\mvnw.cmd spring-boot:run
 ```
 
-## Publicação no GitHub e commits da equipe
+## Erro 'no configuration file provided: not found' 
 
-O ZIP não inclui a pasta `.git` e, portanto, não contém histórico de commits. Para atender à observação do professor, cada integrante deve entrar no repositório compartilhado usando sua própria conta Git, fazer commits das alterações pelas quais foi responsável e enviá-los ao GitHub.
+No Visual Studio rode:
 
-Comandos úteis:
-
-```powershell
-git log --all --oneline --graph --decorate
-git shortlog -sne --all
-git log --all --author="Nome do integrante" --oneline
-```
-
-No GitHub, prefira manter este arquivo como `README.md`, pois ele é exibido automaticamente na página principal do repositório. O arquivo `README.txt` também acompanha o projeto como cópia em texto simples.
-
-## Limitações conhecidas
-
-- A interface de acessibilidade oferece seletor de idioma, leitura por voz do navegador, modo escuro, alto contraste e ajuste de fonte, mas nem todo o texto das páginas está traduzido.
-- A leitura em voz depende do suporte e das vozes disponíveis no navegador/sistema.
-- O requisito de resposta inferior a 10 segundos não foi medido; precisa ser testado no ambiente de demonstração.
-- O banco local não é compartilhado automaticamente entre computadores diferentes. Para uma base comum, o MySQL precisa estar hospedado em um endereço acessível a todos.
-- Antes de uso real, ainda seriam necessários reforço de validações, política de senhas, backup, privacidade e revisão de segurança.
+cd .\Acervo-de-uma-biblioteca-com-emprestimo-dos-livros-Entrega-Final-Limpa
+dir
+docker compose up -d mysql
+docker compose ps

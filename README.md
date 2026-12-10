@@ -107,7 +107,6 @@ Na primeira inicialização com o banco vazio, o sistema cria automaticamente um
 **Funcionário (acesso administrativo)**
 
 - E-mail: `admin@biblioteca.local`
-- CPF: `00000000000`
 - Senha: `Biblioteca123!`
 
 **Usuários comuns (pesquisa do acervo)**
